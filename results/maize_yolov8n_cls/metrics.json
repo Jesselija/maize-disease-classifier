@@ -1,0 +1,90 @@
+{
+  "model": "maize_yolov8n_cls.pt",
+  "test_images": 671,
+  "accuracy": 0.9508,
+  "macro_f1": 0.9434,
+  "per_class": {
+    "Background": {
+      "precision": 1.0,
+      "recall": 0.9211,
+      "f1-score": 0.9589,
+      "support": 38.0
+    },
+    "Blight": {
+      "precision": 0.8836,
+      "recall": 0.9543,
+      "f1-score": 0.9176,
+      "support": 175.0
+    },
+    "Common_Rust": {
+      "precision": 0.9843,
+      "recall": 0.9592,
+      "f1-score": 0.9716,
+      "support": 196.0
+    },
+    "Gray_Leaf_Spot": {
+      "precision": 0.9012,
+      "recall": 0.8391,
+      "f1-score": 0.869,
+      "support": 87.0
+    },
+    "Healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 175.0
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "Background",
+      "Blight",
+      "Common_Rust",
+      "Gray_Leaf_Spot",
+      "Healthy"
+    ],
+    "rows_are_actual": [
+      [
+        35,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        167,
+        2,
+        6,
+        0
+      ],
+      [
+        0,
+        6,
+        188,
+        2,
+        0
+      ],
+      [
+        0,
+        13,
+        1,
+        73,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        175
+      ]
+    ]
+  },
+  "app_rules": {
+    "threshold": 0.65,
+    "leaf_photos_wrongly_rejected": 0.0316,
+    "non_leaf_photos_correctly_rejected": 0.9474,
+    "accuracy_on_accepted_leaf_photos": 0.9706
+  }
+}

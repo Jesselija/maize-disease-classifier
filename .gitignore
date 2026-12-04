@@ -1,0 +1,15 @@
+# Images are not committed; only the split manifest is.
+data/*
+!data/split_manifest.csv
+
+# Training outputs and downloaded base weights
+runs/
+yolov8n-cls.pt
+*.cache
+
+# Python / OS
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store

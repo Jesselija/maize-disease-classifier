@@ -1,0 +1,38 @@
+file,actual,predicted,confidence
+Background/20260412_162337.jpg,Background,Blight,0.907
+Background/20260412_162830.jpg,Background,Blight,0.997
+Blight/Corn_Blight (270).JPG,Blight,Gray_Leaf_Spot,0.992
+Blight/Corn_Blight (29).jpg,Blight,Gray_Leaf_Spot,0.507
+Blight/Corn_Blight (316).JPG,Blight,Gray_Leaf_Spot,0.545
+Blight/Corn_Blight (39).jpg,Blight,Gray_Leaf_Spot,0.909
+Blight/Corn_Blight (402).JPG,Blight,Gray_Leaf_Spot,0.761
+Blight/Corn_Blight (43).jpg,Blight,Gray_Leaf_Spot,0.609
+Blight/Corn_Blight (62).jpg,Blight,Gray_Leaf_Spot,0.500
+Blight/Corn_Blight (81).jpg,Blight,Common_Rust,0.776
+Blight/Corn_Blight (972).JPG,Blight,Gray_Leaf_Spot,0.847
+Common_Rust/Corn_Common_Rust (1267).jpg,Common_Rust,Blight,0.609
+Common_Rust/Corn_Common_Rust (1287).jpg,Common_Rust,Gray_Leaf_Spot,0.702
+Common_Rust/Corn_Common_Rust (1298).jpg,Common_Rust,Blight,0.813
+Common_Rust/Corn_Common_Rust (1305).jpg,Common_Rust,Blight,0.712
+Common_Rust/Corn_Common_Rust (18).jpg,Common_Rust,Gray_Leaf_Spot,0.591
+Common_Rust/Corn_Common_Rust (19).jpg,Common_Rust,Blight,0.598
+Common_Rust/Corn_Common_Rust (28).jpg,Common_Rust,Blight,0.556
+Common_Rust/Corn_Common_Rust (55).jpg,Common_Rust,Blight,0.589
+Common_Rust/Corn_Common_Rust (57).jpg,Common_Rust,Blight,0.424
+Common_Rust/Corn_Common_Rust (58).jpg,Common_Rust,Blight,0.738
+Common_Rust/Corn_Common_Rust (69).jpg,Common_Rust,Blight,0.772
+Gray_Leaf_Spot/Corn_Gray_Spot (123).JPG,Gray_Leaf_Spot,Blight,0.969
+Gray_Leaf_Spot/Corn_Gray_Spot (127).JPG,Gray_Leaf_Spot,Blight,0.813
+Gray_Leaf_Spot/Corn_Gray_Spot (196).JPG,Gray_Leaf_Spot,Blight,0.819
+Gray_Leaf_Spot/Corn_Gray_Spot (33).jpg,Gray_Leaf_Spot,Common_Rust,0.666
+Gray_Leaf_Spot/Corn_Gray_Spot (358).JPG,Gray_Leaf_Spot,Blight,0.589
+Gray_Leaf_Spot/Corn_Gray_Spot (415).JPG,Gray_Leaf_Spot,Blight,0.998
+Gray_Leaf_Spot/Corn_Gray_Spot (432).JPG,Gray_Leaf_Spot,Blight,0.963
+Gray_Leaf_Spot/Corn_Gray_Spot (454).JPG,Gray_Leaf_Spot,Blight,0.579
+Gray_Leaf_Spot/Corn_Gray_Spot (458).JPG,Gray_Leaf_Spot,Blight,0.545
+Gray_Leaf_Spot/Corn_Gray_Spot (459).JPG,Gray_Leaf_Spot,Blight,0.748
+Gray_Leaf_Spot/Corn_Gray_Spot (568).jpg,Gray_Leaf_Spot,Blight,0.680
+Gray_Leaf_Spot/Corn_Gray_Spot (569).jpg,Gray_Leaf_Spot,Common_Rust,0.760
+Gray_Leaf_Spot/Corn_Gray_Spot (572).jpg,Gray_Leaf_Spot,Blight,0.862
+Gray_Leaf_Spot/Corn_Gray_Spot (6).jpg,Gray_Leaf_Spot,Blight,0.942
+Gray_Leaf_Spot/Corn_Gray_Spot (79).jpg,Gray_Leaf_Spot,Blight,0.884

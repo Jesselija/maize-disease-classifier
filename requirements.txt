@@ -1,0 +1,10 @@
+# Tested with Python 3.13 and the versions in brackets.
+ultralytics>=8.4,<9      # 8.4.37
+torch>=2.2               # 2.11.0
+tensorflow>=2.16         # 2.20.0  (only needed for .tflite inference/export)
+scikit-learn>=1.4        # 1.7.1
+matplotlib>=3.8          # 3.10.5
+pillow>=10               # 11.3.0
+numpy>=1.26              # 2.3.2
+# The first TFLite export makes Ultralytics auto-install its converter (onnx2tf and friends),
+# so run it once with an internet connection.
