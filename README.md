@@ -70,8 +70,8 @@ The images aren't in this repo. [`data/split_manifest.csv`](data/split_manifest.
 ```bash
 pip install -r requirements.txt
 
-# 1. Rebuild the exact split (needs the raw class folders: Background/, Blight/, ...)
-python src/make_splits.py --source /path/to/raw --out data/splits --manifest data/split_manifest.csv
+# 1. Put the raw class folders (Background/, Blight/, ...) in data/raw/, then rebuild the exact split
+python src/make_splits.py --source data/raw --out data/splits --manifest data/split_manifest.csv
 
 # 2. Train and export to TFLite (CPU works; add --device mps on Apple silicon)
 python src/train.py --data data/splits --export-tflite
